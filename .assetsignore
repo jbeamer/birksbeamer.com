@@ -1,0 +1,6 @@
+# Keep repo files out of the public site (Workers static assets)
+.git
+.gitignore
+.assetsignore
+.DS_Store
+wrangler.jsonc
