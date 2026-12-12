@@ -4,3 +4,4 @@
 .assetsignore
 .DS_Store
 wrangler.jsonc
+CLAUDE.md
